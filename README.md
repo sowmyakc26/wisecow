@@ -66,7 +66,7 @@ python3 scripts/app_health_checker.py https://wisecow.local
 
 
 
-SCREENSHOTS FOR PROBLEM STATEMENT 1
+SCREENSHOTS FOR VERIFICATION
 
 <img width="1364" height="662" alt="is it forked" src="https://github.com/user-attachments/assets/dd0749e6-fe42-4a6a-92f5-3811cbcec381" />
 
@@ -109,6 +109,11 @@ SCREENSHOTS FOR PROBLEM STATEMENT 1
 
 
 <img width="1341" height="514" alt="success action" src="https://github.com/user-attachments/assets/a11163f2-19b7-46e9-871a-9b3ffc77d2a3" />
+
+
+
+
+<img width="1352" height="613" alt="problem statement 2 screenshot" src="https://github.com/user-attachments/assets/de68e0cf-457b-4d12-b8f2-ff26a3096d42" />
 
 
 
