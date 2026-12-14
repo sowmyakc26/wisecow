@@ -63,3 +63,32 @@ chmod +x scripts/system_health.sh
 
 Sends an HTTP/HTTPS GET request to the target application URL (defaulting to https://wisecow.local) and reports UP for 2xx responses or DOWN for errors/timeouts.
 python3 scripts/app_health_checker.py https://wisecow.local
+
+
+
+SCREENSHOTS FOR PROBLEM STATEMENT 1
+
+<img width="1364" height="662" alt="is it forked" src="https://github.com/user-attachments/assets/dd0749e6-fe42-4a6a-92f5-3811cbcec381" />
+
+<img width="643" height="382" alt="i guess cloning done" src="https://github.com/user-attachments/assets/1311145d-4617-4604-b2cf-af0b98bee13c" />
+
+<img width="1339" height="583" alt="screenshot1" src="https://github.com/user-attachments/assets/72178867-5380-4c6a-8435-3f16a42cb8bd" />
+
+<img width="1011" height="446" alt="screenshot 2" src="https://github.com/user-attachments/assets/6aa34d9e-c581-41ca-b30f-6eebd858069c" />
+
+<img width="1354" height="582" alt="latest docker push screenshot 3" src="https://github.com/user-attachments/assets/bcf8144f-5204-4273-a466-da0b8da6760d" />
+
+<img width="1366" height="584" alt="screenshot 5 k8sss" src="https://github.com/user-attachments/assets/2518eb1b-2e62-4c64-8750-64ace338fbe3" />
+
+
+<img width="1365" height="591" alt="screenshot 6" src="https://github.com/user-attachments/assets/3007e919-06d3-4fc3-b039-dc4ae4cce1e6" />
+
+
+<img width="1364" height="591" alt="screenshot 7" src="https://github.com/user-attachments/assets/b9e9f1ca-df96-4891-bacf-c8ce3f1b3117" />
+
+
+<img width="1353" height="592" alt="screenshot 8" src="https://github.com/user-attachments/assets/f046183a-6c4c-4952-a8fe-814e80b8a4d7" />
+
+
+<img width="1341" height="514" alt="success action" src="https://github.com/user-attachments/assets/a11163f2-19b7-46e9-871a-9b3ffc77d2a3" />
+
