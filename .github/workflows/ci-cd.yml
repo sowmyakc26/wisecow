@@ -32,9 +32,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Set up kubectl
-        uses: azure/setup-kubectl@v4
-
       - name: Validate Kubernetes manifests
-        run: |
-          kubectl apply --dry-run=client -f k8s/
+        uses: docker://ghcr.io/yannh/kubeconform:latest
+        with:
+          args: -summary k8s/
